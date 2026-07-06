@@ -1,4 +1,4 @@
-* [首页](README.md)
+* [首页](/)
 
 * Java 学习笔记
   * [Java基础语法](Java/2Java基础语法.md)

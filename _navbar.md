@@ -1,3 +1,3 @@
 - [封面](/)
-- [首页](README)
-- [关于](about)
+- [首页](home.md)
+- [关于](about.md)
