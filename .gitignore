@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+*.zip
+*.pdf
+
+# 不对外公开的目录
+Linux/Linux系统软件安装.md
+Python/
+Java/0My.md
+Java/1CMD.md
+Java/15Java微服务.md
