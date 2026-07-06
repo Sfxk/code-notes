@@ -7,7 +7,7 @@
 ## 📧 联系方式
 
 - **邮箱**：lnx777@qq.com
-- **GitHub**：[GitHub]()
+- **GitHub**：[GitHub地址](https://github.com/Sfxk/code-notes.git)
 
 ---
 

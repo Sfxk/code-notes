@@ -4,5 +4,5 @@
 
 > 个人技术笔记
 
-[GitHub]()
-[开始阅读](README)
+[GitHub](https://github.com/Sfxk/code-notes.git)
+[开始阅读](README.md)
