@@ -100,7 +100,7 @@ Redis的官方网站地址：`https://redis.io/`
 
 注意：我这里安装的是**完整的 Redis Stack 增强版**，不是原生OSS标准版。安装方式和配置文件信息有较大差异。
 
-**个人建议还是安装原生OSS标准版，增强版我踩的坑挺多的**。
+<span style="color:red;">**个人建议还是安装原生OSS标准版，增强版我踩的坑挺多的**</span>。
 
 ### macOS(完整版)
 
@@ -538,7 +538,7 @@ sudo nano /etc/redis/redis.conf
 # 监听地址修改
 bind 0.0.0.0
 # 设置密码
-requirepass lnx_Pwd_122@1826
+requirepass 密码
 ```
 
 

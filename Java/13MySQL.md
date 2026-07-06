@@ -797,7 +797,7 @@ public class JdbcTest {
         // 2、获取数据库连接
         String url = "jdbc:mysql://localhost:3306/web01";
         String username = "root";
-        String password = "lnx_pwd_122@1826";
+        String password = "xxx";
         Connection conn = DriverManager.getConnection(url, username, password);
         // 3、获取SQL语句执行对象
         Statement statement = conn.createStatement();
@@ -887,7 +887,7 @@ Test
   public void testSelect() throws Exception{
       String url = "jdbc:mysql://localhost:3306/web01";
       String username = "root";
-      String password = "lnx_pwd_122@1826";
+      String password = "xxx";
 
       Connection conn = null;
       PreparedStatement stmt = null;
@@ -1092,7 +1092,7 @@ spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 #访问数据库-用户名
 spring.datasource.username=root
 #访问数据库-密码
-spring.datasource.password=lnx_pwd_122@1826
+spring.datasource.password=xxx
 
 ```
 
@@ -1324,7 +1324,7 @@ spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 # mysql8.0需要加时区
 spring.datasource.url=jdbc:mysql://localhost:3306/web01?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
 spring.datasource.username=root
-spring.datasource.password=lnx_pwd_122@1826
+spring.datasource.password=xxx
 
 # Druid特定配置（如果需要）
 spring.datasource.druid.initial-size=5
