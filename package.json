@@ -1,0 +1,24 @@
+{
+  "name": "typora",
+  "version": "1.0.0",
+  "description": "这里是我的技术笔记总览。你可以从这里直接进入对应的学习模块，或者使用左下角的侧边栏查看详细目录。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sfxk/code-notes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sfxk/code-notes/issues"
+  },
+  "homepage": "https://github.com/Sfxk/code-notes#readme",
+  "dependencies": {
+    "docsify": "^4.13.1"
+  }
+}
