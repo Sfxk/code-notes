@@ -21,6 +21,7 @@
 - [Linux&Docker](Java/12Linux&Docker.md)
 - [MySQL](Java/13MySQL.md)
 - [Redis](Java/14Redis.md)
+- [AI](Java/16AI.md)
 - [数据结构与算法](Java/数据结构与算法.md)
 - [设计模式](Java/设计模式.md)
 
