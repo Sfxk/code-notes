@@ -4079,6 +4079,9 @@ nginx -t
 
 # 重启 Nginx 使配置生效
 brew services restart nginx
+
+# 或者：重新加载配置（不中断ngxin）
+nginx -s reload
 ```
 
 
